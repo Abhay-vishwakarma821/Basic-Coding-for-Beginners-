@@ -1,6 +1,3 @@
-
-// MOBILE NAVIGATION
-
 const menuToggle = document.getElementById("menuToggle");
 const navigation = document.getElementById("navigation");
 
@@ -17,7 +14,6 @@ menuToggle.addEventListener("click", () => {
 });
 
 
-// CLOSE MENU AFTER CLICKING A LINK
 
 document.querySelectorAll(".nav-link").forEach((link) => {
 
@@ -38,7 +34,6 @@ document.querySelectorAll(".nav-link").forEach((link) => {
 });
 
 
-// SIGNUP FORM VALIDATION
 
 const signupForm = document.getElementById("signupForm");
 
@@ -65,7 +60,6 @@ signupForm.addEventListener("submit", (event) => {
 });
 
 
-// RESET FORM MESSAGE
 
 signupForm.addEventListener("reset", () => {
 
