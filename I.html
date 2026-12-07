@@ -1,0 +1,331 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Basic Coding | For Beginners</title>
+    <link rel="stylesheet" href="tile.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<header class="site-header" id="top">
+    <a class="brand" href="#home">
+        <span class="brand-mark">&lt;/&gt;</span>
+        <span class="brand-copy">
+            <strong>Basic <span>Coding</span></strong>
+            <small>For Beginners</small>
+        </span>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle">☰</button>
+
+    <nav class="navigation" id="navigation">
+        <a class="nav-link active" href="#home">⌂ Home</a>
+        <a class="nav-link" href="#signup">♟ Sign Up</a>
+        <a class="nav-link" href="#videos">▶ Coding Videos</a>
+        <a class="nav-link" href="#topics">▤ Topics</a>
+    </nav>
+</header>
+
+<main>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+        <div class="hero-copy">
+            <p class="eyebrow">YOUR CODING JOURNEY STARTS HERE</p>
+
+            <h1>
+                Welcome to the Website of<br>
+                <span>Basic Coding for Beginners</span>
+            </h1>
+
+            <p class="hero-subtitle">
+                Learn coding and improve your skills by working on it.
+            </p>
+
+            <a class="primary-button" href="#topics">
+                Start Learning →
+            </a>
+        </div>
+
+        <div class="hero-art">
+            <div class="orbit orbit-one"></div>
+            <div class="orbit orbit-two"></div>
+
+            <div class="code-laptop">
+                <div class="laptop-screen">
+                    <span>&lt;/&gt;</span>
+                </div>
+                <div class="laptop-base"></div>
+            </div>
+
+            <div class="tech-badge html-badge">5</div>
+            <div class="tech-badge css-badge">3</div>
+            <div class="tech-badge js-badge">JS</div>
+            <div class="tech-badge c-badge">C</div>
+
+            <p class="hero-note">Code<br>Dream<br>Build</p>
+        </div>
+    </section>
+
+    <div class="content-grid">
+
+        <!-- ABOUT SECTION -->
+        <section class="panel about-panel" id="about">
+
+            <div class="panel-heading">
+                <span class="heading-icon">ⓘ</span>
+                <h2>About <b>Our Website</b></h2>
+            </div>
+
+            <div class="about-layout">
+                <div class="about-copy">
+
+                    <p>
+                        Welcome to our website! Our goal is to make learning
+                        programming simple, easy, and enjoyable for everyone,
+                        especially beginners.
+                    </p>
+
+                    <p>
+                        This website is designed for students and people who
+                        are starting their coding journey. Here, you can learn
+                        the fundamentals of programming step by step.
+                    </p>
+
+                    <h3>⭐ What You Will Learn</h3>
+
+                    <ul class="learning-list">
+                        <li><span>✓</span><p><b>HTML:</b> Create and structure web pages.</p></li>
+                        <li><span>✓</span><p><b>CSS:</b> Style and design websites.</p></li>
+                        <li><span>✓</span><p><b>C Programming:</b> Understand programming fundamentals.</p></li>
+                        <li><span>✓</span><p><b>JavaScript:</b> Make websites interactive.</p></li>
+                        <li><span>✓</span><p><b>Basic Coding Concepts:</b> Variables, data types, operators, conditions, and loops.</p></li>
+                    </ul>
+                </div>
+
+                <div class="student-art">
+                    <div class="idea-bulb">💡</div>
+                    <div class="student-emoji">👨‍💻</div>
+                    <div class="student-laptop">&lt;/&gt;</div>
+                    <p>Learn<br>Code<br><em>Grow More...</em></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SIGNUP SECTION -->
+        <section class="panel signup-panel" id="signup">
+
+            <div class="panel-heading">
+                <span class="heading-icon">♟</span>
+                <h2>Student Sign Up Form</h2>
+            </div>
+
+            <form id="signupForm">
+
+                <label class="input-wrap">
+                    <span>♟</span>
+                    <input type="text" id="fullName"
+                        placeholder="Full Name" required minlength="2">
+                </label>
+
+                <label class="input-wrap">
+                    <span>✉</span>
+                    <input type="email" id="email"
+                        placeholder="Enter your Email" required>
+                </label>
+
+                <label class="input-wrap">
+                    <span>🔒</span>
+                    <input type="password" id="password"
+                        placeholder="Enter Password (min. 6 characters)"
+                        required minlength="6">
+                </label>
+
+                <label class="input-wrap">
+                    <span>☎</span>
+                    <input type="tel" id="phone"
+                        placeholder="Enter Phone Number"
+                        pattern="[0-9+\-\s]{8,15}" required>
+                </label>
+
+                <div class="form-line">
+                    <strong>Gender:</strong>
+
+                    <label class="radio-label">
+                        <input type="radio" name="gender" value="Male" required>
+                        Male
+                    </label>
+
+                    <label class="radio-label">
+                        <input type="radio" name="gender" value="Female">
+                        Female
+                    </label>
+
+                    <label class="radio-label">
+                        <input type="radio" name="gender" value="Prefer not to say">
+                        Prefer not to say
+                    </label>
+                </div>
+
+                <div class="course-line">
+                    <label for="course">Course:</label>
+
+                    <select id="course" required>
+                        <option value="">Choose a course</option>
+                        <option>BSc IT</option>
+                        <option>BBA</option>
+                        <option>B.Com</option>
+                        <option>BCA</option>
+                        <option>Other</option>
+                    </select>
+                </div>
+
+                <div class="form-buttons">
+                    <button class="primary-button" type="submit">
+                        ➤ Sign Up
+                    </button>
+
+                    <button class="reset-button" type="reset">
+                        ↻ Reset
+                    </button>
+                </div>
+
+                <p class="form-message" id="formMessage"></p>
+                <p class="form-note">
+                    Demo form only — submissions are not stored or sent anywhere.
+                </p>
+
+            </form>
+        </section>
+
+        <!-- VIDEO SECTION -->
+        <section class="panel videos-panel" id="videos">
+
+            <div class="panel-heading">
+                <span class="heading-icon play-icon">▶</span>
+                <div>
+                    <h2>Apna College Coding Videos</h2>
+                    <p>Learn programming from Apna College.</p>
+                </div>
+            </div>
+
+            <div class="video-grid">
+
+                <a class="video-card orange"
+                   href="https://youtu.be/HcOc7P5BMi4"
+                   target="_blank" rel="noopener noreferrer">
+                    <span class="youtube-icon">▶</span>
+                    <b>HTML Tutorial<br>for Beginners</b>
+                    <span class="arrow">➜</span>
+                </a>
+
+                <a class="video-card yellow"
+                   href="https://youtu.be/ajdRvxDWH4w"
+                   target="_blank" rel="noopener noreferrer">
+                    <span class="youtube-icon">▶</span>
+                    <b>JavaScript Full<br>Course</b>
+                    <span class="arrow">➜</span>
+                </a>
+
+                <a class="video-card green"
+                   href="https://youtu.be/irqbmMNs2Bo"
+                   target="_blank" rel="noopener noreferrer">
+                    <span class="youtube-icon">▶</span>
+                    <b>C Programming<br>Full Course</b>
+                    <span class="arrow">➜</span>
+                </a>
+
+                <a class="video-card pink"
+                   href="https://youtu.be/ESnrn1kAD4E"
+                   target="_blank" rel="noopener noreferrer">
+                    <span class="youtube-icon">▶</span>
+                    <b>CSS Full Course<br>Tutorial</b>
+                    <span class="arrow">➜</span>
+                </a>
+
+            </div>
+        </section>
+
+        <!-- TOPICS SECTION -->
+        <section class="panel topics-panel" id="topics">
+
+            <div class="panel-heading">
+                <span class="heading-icon book-icon">▤</span>
+                <h2>Topics Covered on Our Website</h2>
+            </div>
+
+            <div class="table-wrap">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Sr. No.</th>
+                            <th>Topics</th>
+                            <th>Description</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>1</td>
+                            <td>HTML</td>
+                            <td>Learn website structure</td>
+                        </tr>
+
+                        <tr>
+                            <td>2</td>
+                            <td>JavaScript</td>
+                            <td>Learn programming and interactivity</td>
+                        </tr>
+
+                        <tr>
+                            <td>3</td>
+                            <td>C Programming</td>
+                            <td>Learn basic programming</td>
+                        </tr>
+
+                        <tr>
+                            <td>4</td>
+                            <td>CSS</td>
+                            <td>Learn to make attractive websites</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+    </div>
+</main>
+
+<!-- FOOTER -->
+<footer class="site-footer" id="contact">
+
+    <div class="footer-tagline">
+        Keep Learning... Keep Coding...!
+    </div>
+
+    <div class="footer-contact">
+        <h2>✉ Contact Us</h2>
+        <a href="mailto:abhivishwakarma821@gmail.com">
+            abhivishwakarma821@gmail.com
+        </a>
+    </div>
+
+    <a class="email-button"
+       href="mailto:abhivishwakarma821@gmail.com">
+        ✉ Email Us
+    </a>
+
+    <p class="copyright">
+        © 2026 Student Website<br>
+        All Rights Reserved ❤️
+    </p>
+
+    <span class="footer-code">&lt;/&gt;</span>
+
+</footer>
+
+</body>
+</html>
